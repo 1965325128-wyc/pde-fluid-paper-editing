@@ -3,7 +3,7 @@ name: pde-fluid-paper-editing
 description: Edit the language of research papers on partial differential equations and fluid mechanics. Use for polishing, shortening, or reorganizing abstracts, introductions, theorem statements, and technical prose while preserving the mathematical claims, notation, and citations.
 ---
 
-# PDE流体方向的论文语言修改
+# Language Editing for PDE and Fluid Mechanics Papers
 
 Use the supplied manuscript as the source of the paper's claims and evidence. Follow the author's current instructions, intended audience, and venue requirements. Keep the manuscript's language unless the author requests a different one.
 
